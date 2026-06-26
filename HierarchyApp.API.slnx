@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../HierarchyApp.Web/HierarchyApp.Web.csproj" Id="b121bcc9-80fd-4a4a-b215-635eaea0d8cd" />
+  <Project Path="HierarchyApp.API.csproj" />
+</Solution>
